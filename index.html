@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Tarea entregable 4 - Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="">
+
+  <meta property="og:title" content="">
+  <meta property="og:type" content="">
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+  <meta property="og:image:alt" content="">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.png">
+
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#fafafa">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="header">
+    <picture>
+      <source media="(min-width: 1024px)" srcset="img/circles_desktop.svg">
+      <img src="img/circles.svg" alt="Circulos de fondo" class="decoration-circles">
+    </picture>
+
+    <picture>
+      <source media="(min-width: 1024px)" srcset="img/oval_desktop.svg">
+      <img src="img/oval.svg" alt="Circulo de fondo" class="decoration-oval">
+    </picture>
+
+    <div class="container header__wrapper">
+      <a href="#" class="logo">
+        <img src="img/logo_adamkeyes.svg" alt="Adam Keyes Logo">
+      </a>
+
+      <nav class="social-nav">
+        <ul>
+          <li><a href="#"><img src="img/logo_github.svg" alt="GitHub"></a></li>
+          <li><a href="#"><img src="img/logo_smile.svg" alt="Frontend Mentor"></a></li>
+          <li><a href="#"><img src="img/logo_linkedin.svg" alt="LinkedIn"></a></li>
+          <li><a href="#"><img src="img/logo_twitter.svg" alt="Twitter"></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__wrapper">
+        <div class="hero__image">
+           <picture>
+              <source media="(min-width: 1024px)" srcset="img/adam-desktop.png">
+              <source media="(min-width: 768px)" srcset="img/adam-tablet.png">
+              <img src="img/adam.png" alt="Foto del desarrollador Adam Keyes" class="hero__image-img">
+            </picture>
+        </div>
+
+        <div class="hero__content">
+          <h1>Nice to meet you! <br> I’m <span class="underline">Adam Keyes</span>.</h1>
+          <p>Based in the UK, I’m a front-end developer passionate about building accessible web apps that users love.</p>
+          <a href="#contact" class="cta-link">CONTACT ME</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills">
+      <div class="container skills__grid">
+        <div class="skill">
+          <h3>HTML</h3>
+          <p>4 Years Experience</p>
+        </div>
+        <div class="skill">
+          <h3>CSS</h3>
+          <p>4 Years Experience</p>
+        </div>
+        <div class="skill">
+          <h3>JavaScript</h3>
+          <p>4 Years Experience</p>
+        </div>
+        <div class="skill">
+          <h3>Accessibility</h3>
+          <p>4 Years Experience</p>
+        </div>
+        <div class="skill">
+          <h3>React</h3>
+          <p>3 Years Experience</p>
+        </div>
+        <div class="skill">
+          <h3>Sass</h3>
+          <p>3 Years Experience</p>
+        </div>
+      </div>
+
+      <picture>
+        <source media="(min-width: 1024px)" srcset="img/circles2_desktop.svg">
+        <img src="img/circles2.svg" alt="Circulos de fondo" class="decoration-circles-2">
+      </picture>
+    </section>
+
+    <section class="projects">
+      <div class="container">
+        
+        <div class="projects__header">
+          <h2>Projects</h2>
+          <a href="#contact" class="cta-link">CONTACT ME</a>
+        </div>
+
+        <div class="projects__grid">
+
+          <article class="project-card">
+            <div class="project-card__image">
+              <img src="img/design_portfolio.jpg" alt="Design Portfolio Preview">
+            </div>
+              <h3>DESIGN PORTFOLIO</h3>
+              
+              <div class="project-card__tags">
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+
+              <div class="project-card__links">
+                <a href="#" class="cta-link">VIEW PROJECT</a>
+                <a href="#" class="cta-link">VIEW CODE</a>
+              </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__image">
+              <img src="img/e-learning_page.jpg" alt="E-Learning Page Preview">
+            </div>
+            <h3>E-LEARNING LANDING PAGE</h3>
+            
+            <div class="project-card__tags">
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+
+            <div class="project-card__links">
+              <a href="#" class="cta-link">VIEW PROJECT</a>
+              <a href="#" class="cta-link">VIEW CODE</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__image">
+              <img src="img/todo_web.jpg" alt="Todo App Preview">
+            </div>
+            <h3>TODO WEB APP</h3>
+            
+            <div class="project-card__tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="project-card__links">
+              <a href="#" class="cta-link">VIEW PROJECT</a>
+              <a href="#" class="cta-link">VIEW CODE</a>
+            </div>
+          </article>
+          
+          <article class="project-card">
+            <div class="project-card__image">
+              <img src="img/entertainment_web.jpg" alt="Todo App Preview">
+            </div>
+            <h3>ENTERTAINMENT WEB APP</h3>
+            
+            <div class="project-card__tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="project-card__links">
+              <a href="#" class="cta-link">VIEW PROJECT</a>
+              <a href="#" class="cta-link">VIEW CODE</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__image">
+              <img src="img/memory_game.jpg" alt="Todo App Preview">
+            </div>
+            <h3>MEMORY GAME</h3>
+            
+            <div class="project-card__tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="project-card__links">
+              <a href="#" class="cta-link">VIEW PROJECT</a>
+              <a href="#" class="cta-link">VIEW CODE</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__image">
+              <img src="img/art_gallery.jpg" alt="Todo App Preview">
+            </div>
+            <h3>ART GALLERY SHOWCASE</h3>
+            
+            <div class="project-card__tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="project-card__links">
+              <a href="#" class="cta-link">VIEW PROJECT</a>
+              <a href="#" class="cta-link">VIEW CODE</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="contact" id="contact">
+    <div class="container contact__wrapper">
+      <div class="contact__content">
+        <h2>Contact</h2>
+        <p>I would love to hear about your project and how I could help. Please fill in the form, and I’ll get back to you as soon as possible.</p>
+      </div>
+      
+      <form class="contact__form">
+        <div class="form-group">
+          <input type="text" placeholder="NAME" aria-label="Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="EMAIL" aria-label="Email" required>
+        </div>
+        <div class="form-group">
+          <textarea placeholder="MESSAGE" aria-label="Message" required></textarea>
+        </div>
+        <button type="submit" class="cta-link">SEND MESSAGE</button>
+      </form>
+    </div>
+
+    <picture>
+      <source media="(min-width: 1024px)" srcset="img/circles3_desktop.svg">
+
+      <img src="img/circles3.svg" alt="Circulos de fondo" class="decoration-circles-3">
+    </picture>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__wrapper">
+      <a href="#" class="logo">
+        <img src="img/logo_adamkeyes.svg" alt="Adam Keyes Logo">
+      </a>
+
+      <nav class="social-nav">
+        <ul>
+          <li><a href="#"><img src="img/logo_github.svg" alt="GitHub"></a></li>
+          <li><a href="#"><img src="img/logo_smile.svg" alt="Frontend Mentor"></a></li>
+          <li><a href="#"><img src="img/logo_linkedin.svg" alt="LinkedIn"></a></li>
+          <li><a href="#"><img src="img/logo_twitter.svg" alt="Twitter"></a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+
+</body>
+
+</html>
